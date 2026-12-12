@@ -11,3 +11,6 @@ Community feedback is welcome through GitHub Issues. Source releases will be pub
 ## 中文
 
 A.Link 面向本地文件、GitHub 与 SSH/SFTP 的连接、文件管理和同步。当前为公开仓库筹备阶段，尚未发布可运行源码。欢迎通过 Issues 提交建议。
+
+## Community policies
+[Governance](GOVERNANCE.md) · [Licensing](LICENSING.md) · [Contributing](CONTRIBUTING.md) · [Conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Releases](RELEASING.md)
